@@ -1,1 +1,6 @@
-test-fixtures
+node_modules/
+dist/
+.env
+uploads/
+npm-debug.log*
+test-fixtures/

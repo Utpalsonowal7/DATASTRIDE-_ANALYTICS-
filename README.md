@@ -15,7 +15,7 @@ Architecture decisions, request-flow diagram, AWS plan, and current limitations 
 
 For a production build, run `npm run build` and then `npm start`.
 
-The API listens on `http://localhost:3000` by default. Uploaded files are stored in `uploads/` (ignored by Git).
+The API listens on `http://localhost:8000` by default. Uploaded files are stored in `uploads/` (ignored by Git).
 
 ## Routes
 
